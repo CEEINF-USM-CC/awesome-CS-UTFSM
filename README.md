@@ -4,8 +4,11 @@ Lista `awesome` para apoyo de la carrera de Computer Science (Informatica) de la
 
 > [!TIP]
 > Dado que actualmente existen dos carreras de Informatica (La malla antigua y la nueva de 2025 en adelante) se hara notación para indicar que tipos de contenidos pueden encontrar.
+>
 > [+]: Contenidos exclusivos de la **Malla Nueva**
+>
 > [-]: Contenidos exclusivos de la **Malla Antigua**
+>
 > [*]: Contenidos de ambas mallas
 
 ## Almacenes (Onedrive)
