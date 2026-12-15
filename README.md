@@ -37,3 +37,29 @@ Plantillas bases para la generación de presentaciones, ppt, etc.
 - [Malla Interactiva](https://github.com/BooterMan98/malla-interactiva) [*]: Malla Interactiva para ver los avances de tu carrera.
 - [horario-usm](https://alviniscrack.github.io/horario-usm/) [+]: Generación de horarios USM usando los datos del siga.
   - El repositorio corresponde a [horario-usm (Github)](https://github.com/AlvinIsCrack/horario-usm)
+
+## Cursos
+
+Los siguientes recursos son variados y pueden no ser fuentes oficiales del curso. Usar con cuidado.
+
+### INF201 - Algoritmos y Complejidad
+
+> [!TIP]
+> Si te termina gustando Algoco y te va bien en el C2, es recomendable que revises ProgComp! 
+
+#### Contests
+
+Sección especifica para estudiar ejercicios relacionados con el C2.
+- [Codeforces](https://codeforces.com/): [-] Página principal de ejercicios utilizados para programación Competitiva.
+- [Contest C2 (Codeforces)](https://codeforces.com/group/NmMH3PF6JK/contests): [-] Página contiene los certamenes anteriores para poder probar en Juez Virtual
+- [CSES Problem Set](https://cses.fi/problemset/): Problemas del CSES
+  - Dificultad variada, ir viendo problema por problema cual sirve.
+- [LeetCode Dynamic Programming](https://leetcode.com/problem-list/dynamic-programming/): Lista de ejercicios de programación dinámica en Leetcode.
+
+
+#### Resumen C2
+
+- [Handbook-USM](https://github.com/ProgramacionCompetitivaUTFSM/Handbook-USM): [-] Handbook utilizado en Programación Competitiva que comparte contenidos con Algoco.
+  - Técnicamente no contenido directo del curso, pero muy util en los certamenes.
+- [ALGOrithms-COmpilated](https://github.com/friquelmel9/algorithms-compilated): [-] Handbook creado por estudiantes con enfoque especifico en el C2.
+  - Los contenidos son directamente de Algoco pero referenciados de manera no directa.
