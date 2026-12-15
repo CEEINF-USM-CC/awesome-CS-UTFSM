@@ -42,7 +42,16 @@ Plantillas bases para la generación de presentaciones, ppt, etc.
 
 Los siguientes recursos son variados y pueden no ser fuentes oficiales del curso. Usar con cuidado.
 
-### INF201 - Algoritmos y Complejidad
+> [!TIP]
+> Los cursos son <SIGLA-ANT> (<SIGLA-NUE>). En caso de que sean la misma indicar una vez.
+
+### INF135 (INF280) - Estadistica Computacional
+
+#### Contenidos
+
+- [ProbabilityCourse](https://www.probabilitycourse.com/): Libro introductorio para la probabilidad y estadistica, gratuito y online.
+
+### INF144 (INF201) - Algoritmos y Complejidad
 
 > [!TIP]
 > Si te termina gustando Algoco y te va bien en el C2, es recomendable que revises ProgComp! 
