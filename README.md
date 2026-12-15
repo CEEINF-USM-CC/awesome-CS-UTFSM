@@ -32,7 +32,7 @@ Plantillas bases para la generación de presentaciones, ppt, etc.
 - [utfsm-beamer](https://github.com/jaimercz/utfsm-beamer) [*]: Plantilla para generar diapositivas en _Latex_ (_beamer_) 
 - [utfsm-exam](https://github.com/jaimercz/utfsm-exam) [*]: Plantilla para generar certamenes en _Latex_ 
 
-## Generación de Horarios
+## Horarios
 
 - [Malla Interactiva](https://github.com/BooterMan98/malla-interactiva) [*]: Malla Interactiva para ver los avances de tu carrera.
 - [horario-usm](https://alviniscrack.github.io/horario-usm/) [+]: Generación de horarios USM usando los datos del siga.
