@@ -38,6 +38,35 @@ Plantillas bases para la generación de presentaciones, ppt, etc.
 - [horario-usm](https://alviniscrack.github.io/horario-usm/) [+]: Generación de horarios USM usando los datos del siga.
   - El repositorio corresponde a [horario-usm (Github)](https://github.com/AlvinIsCrack/horario-usm)
 
+## IA
+
+- [Claude](https://claude.com/): IA de Anthropic
+  - Generalmente se asocia a la mejor IA de programación actualmente.
+  - (POR CONFIRMAR) En teoría se entrega gratuitamente la versión pagada para alumnos de magister o superior. 
+  - No hay descuento de estudiante.
+  - Se tiene un plan gratuito y tres planes de suscripción. (Información de las suscripciones aqui)[https://claude.com/pricing]
+- [Claude Code](https://claude.com/product/claude-code): Implementación de IA de Claude mediante terminal para codigo
+  - Herramienta muy valiosa que deja trabajar sobre tu trabajo / repositorio local
+  - Incluido en los planes pagados. Plan gratuito no lo posee.
+- [Gemini](https://gemini.google.com): IA de Google
+  - Incluye plan gratuito y tres planes de suscripción. [Información de las suscripciones aqui](https://gemini.google/subscriptions/)
+  - Para estudiantes se tiene AI Plus gratuito durante 12 meses y un descuento de 71% en el plan AI Pro. [Información de planes estudiantiles aqui](https://gemini.google/students/)
+- [Google Antigravity](https://antigravity.google/): Plataforma de Agentes para Gemini
+  - Posee versión por terminal para trabajar directamente sobre repositorios.
+  - Comparte suscripción con Gemini
+- [NotebookLM](https://notebook.google/): IA implementada que trabaja con la información que le entregas.
+  - A diferencia de las otras IA, esta toma información de las fuentes que les entregas, tales como pdfs, certamenes antiguos, etc.
+  - Muy util para estudiar. Permite hacer resumenes, hacer preguntas sobre conceptos especificos, y hacer preguntas/evaluaciones de los contenidos entregados.
+  - Comparte suscripción con Gemini. 
+- [ChatGPT](https://openai.com/index/chatgpt/). Ia de OpenAI
+  - Incluye plan gratuito y tres planes de suscripción. [Información sobre las suscripciones aquí](https://chatgpt.com/pricing/)
+  - No tiene descuento de estudiantes
+- [Codex](https://openai.com/codex/): Plataforma de Agentes de OpenAI
+- [DeepSeek](https://www.deepseek.com/en/): IA de modelo abierto y MoE.
+  - Es [OpenSource](https://github.com/deepseek-ai/deepseek-v3), podrias andarla gratuitamente en tu PC si posees los recursos.
+  - Chat es gratuito.
+
+
 ## Cursos
 
 Los siguientes recursos son variados y pueden no ser fuentes oficiales del curso. Usar con cuidado.
