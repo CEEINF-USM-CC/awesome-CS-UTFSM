@@ -66,7 +66,6 @@ Plantillas bases para la generación de presentaciones, ppt, etc.
   - Es [OpenSource](https://github.com/deepseek-ai/deepseek-v3), podrias andarla gratuitamente en tu PC si posees los recursos.
   - Chat es gratuito.
 
-
 ## Cursos
 
 Los siguientes recursos son variados y pueden no ser fuentes oficiales del curso. Usar con cuidado.
@@ -94,10 +93,19 @@ Sección especifica para estudiar ejercicios relacionados con el C2.
   - Dificultad variada, ir viendo problema por problema cual sirve.
 - [LeetCode Dynamic Programming](https://leetcode.com/problem-list/dynamic-programming/): Lista de ejercicios de programación dinámica en Leetcode.
 
-
 #### Resumen C2
 
 - [Handbook-USM](https://github.com/ProgramacionCompetitivaUTFSM/Handbook-USM): [-] Handbook utilizado en Programación Competitiva que comparte contenidos con Algoco.
   - Técnicamente no contenido directo del curso, pero muy util en los certamenes.
 - [ALGOrithms-COmpilated](https://github.com/friquelmel9/algorithms-compilated): [-] Handbook creado por estudiantes con enfoque especifico en el C2.
-  - Los contenidos son directamente de Algoco pero referenciados de manera no directa.
+  - Los contenidos son directamente de Algoco pero referenciados mediante ejercicios.
+
+### INF147 (INF285) - Computación Cientifica
+
+- [obsidian-SC-elixir](https://github.com/tclaudioe/obsidian-SC-elixir): Apuntes del profesor Claudio Torres sobre Computación Cientifica en profundidad implementados en obsidian.
+  - Incluyen los contenidos del apunte PDF que también creo Claudio Torres. 
+- [Scientific-Computing](https://github.com/tclaudioe/Scientific-Computing-V3): Repositorio con implementaciones de los contenidos de la asignatura en Jupyter Notebook
+  - Utiles para estudiar Numpy y Laboratorios.
+- [Introduction to Numerical Methods](https://fema42.github.io/numerical_methods/intro.html): Libro online que incluye tematicas del curso
+  - Implementaciones mediante Julia, extrapolables a numpy.
+
