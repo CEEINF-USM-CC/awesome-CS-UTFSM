@@ -72,7 +72,7 @@ Plantillas bases para la generación de presentaciones, ppt, etc.
 Los siguientes recursos son variados y pueden no ser fuentes oficiales del curso. Usar con cuidado.
 
 > [!TIP]
-> Los cursos son <SIGLA-ANT> (<SIGLA-NUE>). En caso de que sean la misma indicar una vez.
+> Los cursos son `<SIGLA-ANT> (<SIGLA-NUE>)`. En caso de que sean la misma indicar una vez.
 
 ### INF135 (INF280) - Estadistica Computacional
 
