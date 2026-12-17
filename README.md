@@ -3,7 +3,7 @@
 Lista `awesome` para apoyo de la carrera de Computer Science (Informatica) de la UTFSM (Universidad Tecnica Federico Santa Maria)
 
 > [!TIP]
-> Dado que actualmente existen dos carreras de Informatica (La malla antigua y la nueva de 2025 en adelante) se hara notación para indicar que tipos de contenidos pueden encontrar.
+> Dado que actualmente existen dos carreras de Informática (La malla antigua y la nueva de 2025 en adelante) se hará notación para indicar qué tipos de contenidos pueden encontrar.
 >
 > [+]: Contenidos exclusivos de la **Malla Nueva**
 >
@@ -13,7 +13,7 @@ Lista `awesome` para apoyo de la carrera de Computer Science (Informatica) de la
 
 ## Almacenes (Onedrive)
 
-Almacenes que incluyen recursos de ramos (Tales como diapositivas, guias o certamenes anteriores).
+Almacenes que incluyen recursos de ramos (Tales como diapositivas, guías o certámenes anteriores).
 
 > [!WARNING]
 > Dado que son contenidos de la universidad, para acceder a estos deben de utilizar su correo institucional.
@@ -35,7 +35,7 @@ Plantillas bases para la generación de presentaciones, ppt, etc.
 ## Horarios
 
 - [Malla Interactiva](https://github.com/BooterMan98/malla-interactiva) [*]: Malla Interactiva para ver los avances de tu carrera.
-- [horario-usm](https://alviniscrack.github.io/horario-usm/) [+]: Generación de horarios USM usando los datos del siga.
+- [horario-usm](https://alviniscrack.github.io/horario-usm/) [+]: Generación de horarios USM usando los datos del SIGA.
   - El repositorio corresponde a [horario-usm (Github)](https://github.com/AlvinIsCrack/horario-usm)
 
 ## IA
@@ -44,21 +44,21 @@ Plantillas bases para la generación de presentaciones, ppt, etc.
   - Generalmente se asocia a la mejor IA de programación actualmente.
   - (POR CONFIRMAR) En teoría se entrega gratuitamente la versión pagada para alumnos de magister o superior. 
   - No hay descuento de estudiante.
-  - Se tiene un plan gratuito y tres planes de suscripción. (Información de las suscripciones aqui)[https://claude.com/pricing]
-- [Claude Code](https://claude.com/product/claude-code): Implementación de IA de Claude mediante terminal para codigo
+  - Se tiene un plan gratuito y tres planes de suscripción. (Información de las suscripciones aquí)[https://claude.com/pricing]
+- [Claude Code](https://claude.com/product/claude-code): Implementación de IA de Claude mediante terminal para código
   - Herramienta muy valiosa que deja trabajar sobre tu trabajo / repositorio local
   - Incluido en los planes pagados. Plan gratuito no lo posee.
 - [Gemini](https://gemini.google.com): IA de Google
-  - Incluye plan gratuito y tres planes de suscripción. [Información de las suscripciones aqui](https://gemini.google/subscriptions/)
+  - Incluye plan gratuito y tres planes de suscripción. [Información de las suscripciones aquí](https://gemini.google/subscriptions/)
   - Para estudiantes se tiene AI Plus gratuito durante 12 meses y un descuento de 71% en el plan AI Pro. [Información de planes estudiantiles aqui](https://gemini.google/students/)
 - [Google Antigravity](https://antigravity.google/): Plataforma de Agentes para Gemini
   - Posee versión por terminal para trabajar directamente sobre repositorios.
   - Comparte suscripción con Gemini
 - [NotebookLM](https://notebook.google/): IA implementada que trabaja con la información que le entregas.
   - A diferencia de las otras IA, esta toma información de las fuentes que les entregas, tales como pdfs, certamenes antiguos, etc.
-  - Muy util para estudiar. Permite hacer resumenes, hacer preguntas sobre conceptos especificos, y hacer preguntas/evaluaciones de los contenidos entregados.
+  - Muy util para estudiar. Permite hacer resúmenes, hacer preguntas sobre conceptos específicos, y hacer preguntas/evaluaciones de los contenidos entregados.
   - Comparte suscripción con Gemini. 
-- [ChatGPT](https://openai.com/index/chatgpt/). Ia de OpenAI
+- [ChatGPT](https://openai.com/index/chatgpt/). IA de OpenAI
   - Incluye plan gratuito y tres planes de suscripción. [Información sobre las suscripciones aquí](https://chatgpt.com/pricing/)
   - No tiene descuento de estudiantes
 - [Codex](https://openai.com/codex/): Plataforma de Agentes de OpenAI
@@ -71,9 +71,9 @@ Plantillas bases para la generación de presentaciones, ppt, etc.
 Los siguientes recursos son variados y pueden no ser fuentes oficiales del curso. Usar con cuidado.
 
 > [!TIP]
-> Los cursos son `<SIGLA-ANT> (<SIGLA-NUE>)`. En caso de que sean la misma indicar una vez.
+> Los cursos son `<SIGLA-NUE> (<SIGLA-ANT>)`. En caso de que sean la misma indicar una vez.
 
-### INF135 (INF280) - Estadistica Computacional
+### INF20426 (INF280) - Estadistica Computacional
 
 #### Contenidos
 
@@ -87,25 +87,25 @@ Los siguientes recursos son variados y pueden no ser fuentes oficiales del curso
 #### Contests
 
 Sección especifica para estudiar ejercicios relacionados con el C2.
-- [Codeforces](https://codeforces.com/): [-] Página principal de ejercicios utilizados para programación Competitiva.
-- [Contest C2 (Codeforces)](https://codeforces.com/group/NmMH3PF6JK/contests): [-] Página contiene los certamenes anteriores para poder probar en Juez Virtual
+- [Codeforces](https://codeforces.com/): [-] Página principal de ejercicios utilizados para programación competitiva.
+- [Contest C2 (Codeforces)](https://codeforces.com/group/NmMH3PF6JK/contests): [-] Página contiene los certámenes anteriores para poder probar en Juez Virtual
 - [CSES Problem Set](https://cses.fi/problemset/): Problemas del CSES
-  - Dificultad variada, ir viendo problema por problema cual sirve.
-- [LeetCode Dynamic Programming](https://leetcode.com/problem-list/dynamic-programming/): Lista de ejercicios de programación dinámica en Leetcode.
+  - Dificultad variada, ir viendo problema por problema cuál sirve.
+- [LeetCode Dynamic Programming](https://leetcode.com/problem-list/dynamic-programming/): Lista de ejercicios de programación dinámica en LeetCode.
 
 #### Resumen C2
 
 - [Handbook-USM](https://github.com/ProgramacionCompetitivaUTFSM/Handbook-USM): [-] Handbook utilizado en Programación Competitiva que comparte contenidos con Algoco.
-  - Técnicamente no contenido directo del curso, pero muy util en los certamenes.
-- [ALGOrithms-COmpilated](https://github.com/friquelmel9/algorithms-compilated): [-] Handbook creado por estudiantes con enfoque especifico en el C2.
+  - Técnicamente no contenido directo del curso, pero muy útil en los certámenes.
+- [ALGOrithms-COmpilated](https://github.com/friquelmel9/algorithms-compilated): [-] Handbook creado por estudiantes con enfoque específico en el C2.
   - Los contenidos son directamente de Algoco pero referenciados mediante ejercicios.
 
 ### INF147 (INF285) - Computación Cientifica
 
-- [obsidian-SC-elixir](https://github.com/tclaudioe/obsidian-SC-elixir): Apuntes del profesor Claudio Torres sobre Computación Cientifica en profundidad implementados en obsidian.
-  - Incluyen los contenidos del apunte PDF que también creo Claudio Torres. 
+- [obsidian-SC-elixir](https://github.com/tclaudioe/obsidian-SC-elixir): Apuntes del profesor Claudio Torres sobre Computación Científica en profundidad implementados en Obsidian.
+  - Incluyen los contenidos del apunte PDF que también creó Claudio Torres. 
 - [Scientific-Computing](https://github.com/tclaudioe/Scientific-Computing-V3): Repositorio con implementaciones de los contenidos de la asignatura en Jupyter Notebook
-  - Utiles para estudiar Numpy y Laboratorios.
+  - Útiles para estudiar Numpy y Laboratorios.
 - [Introduction to Numerical Methods](https://fema42.github.io/numerical_methods/intro.html): Libro online que incluye tematicas del curso
   - Implementaciones mediante Julia, extrapolables a numpy.
 
