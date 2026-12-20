@@ -38,6 +38,17 @@ Plantillas bases para la generación de presentaciones, ppt, etc.
 - [horario-usm](https://alviniscrack.github.io/horario-usm/) [+]: Generación de horarios USM usando los datos del SIGA.
   - El repositorio corresponde a [horario-usm (Github)](https://github.com/AlvinIsCrack/horario-usm)
 
+## Iniciativas y Comunidades
+
+- [Lyoss: Linux y Open Source USM](https://www.lyoss.org/): Comunidad que apoya el Open Source y Linux, creada en colaboración de estudiantes de Informatica y Telematica. 
+  - Incluye varios proyectos abiertos en los que se puede colaborar.
+  - Desarrollo de Hackatones y particiones en ferias externas.
+  - Se hacen cursos externos.
+- [ADA](https://www.instagram.com/ada.usm.cc/): Iniciativa de estudiantes informáticas para la comunidad de muejeres en carreras TIC.
+- [ProgCompUSM](https://www.instagram.com/progcompusm/): Grupo de programación competitiva de la USM.
+- [Labcomp](https://www.instagram.com/labcomp.usm/): Laboratorio de Computación
+- [ChipUSM](https://github.com/ChipUSM): Asociación estudiantil para el diseño de Chips en al USM.
+
 ## IA
 
 - [Claude](https://claude.com/): IA de Anthropic
@@ -65,6 +76,7 @@ Plantillas bases para la generación de presentaciones, ppt, etc.
 - [DeepSeek](https://www.deepseek.com/en/): IA de modelo abierto y MoE.
   - Es [OpenSource](https://github.com/deepseek-ai/deepseek-v3), podrias andarla gratuitamente en tu PC si posees los recursos.
   - Chat es gratuito.
+
 
 ## Cursos
 
