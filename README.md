@@ -123,7 +123,7 @@ Sección especifica para estudiar ejercicios relacionados con el C2.
 - [Introduction to Numerical Methods](https://fema42.github.io/numerical_methods/intro.html): Libro online que incluye tematicas del curso
   - Implementaciones mediante Julia, extrapolables a numpy.
 
-## xxx (INF343) - Sistemas Distribuidos
+### (INF343) - Sistemas Distribuidos
 
 - [Apuntes-Distribuidos](https://github.com/Gxppe/Apuntes-Distribuidos): Apuntes del Certamen2 de Sistemas distribuidos creado por [Gxppe](https://github.com/Gxppe) y [mixedpaipo](https://github.com/mixedpaipo) (Guiuseppe Y Pía)
-- [INF322-C2](https://typst.app/project/r5MWNEkx2jrVgPgrYUS2vt): Variante de Resumen para el C2 creado por [friquelmel](https://github.com/friquelmel9)
+- [INF343-C2](https://typst.app/project/r5MWNEkx2jrVgPgrYUS2vt): Variante de Resumen para el C2 creado por [friquelmel](https://github.com/friquelmel9)
