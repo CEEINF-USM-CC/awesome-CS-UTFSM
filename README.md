@@ -31,6 +31,8 @@ Plantillas bases para la generación de presentaciones, ppt, etc.
 - [utfsm-thesis](https://github.com/jaimercz/utfsm-thesis) [*]: Plantilla para la memoria en _Latex_
 - [utfsm-beamer](https://github.com/jaimercz/utfsm-beamer) [*]: Plantilla para generar diapositivas en _Latex_ (_beamer_) 
 - [utfsm-exam](https://github.com/jaimercz/utfsm-exam) [*]: Plantilla para generar certamenes en _Latex_ 
+- [usm-labfis-latex-template](https://github.com/bumch1e/USM-LABFIS-LATEX-TEMPLATE): [*] _Template_ hecha en _LaTeX_ para
+  los laboratorios de los ramos comunes del Departamento de Física.
 
 ## Horarios
 
