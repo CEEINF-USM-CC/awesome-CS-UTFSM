@@ -31,6 +31,8 @@ Plantillas bases para la generación de presentaciones, ppt, etc.
 - [utfsm-thesis](https://github.com/jaimercz/utfsm-thesis) [*]: Plantilla para la memoria en _Latex_
 - [utfsm-beamer](https://github.com/jaimercz/utfsm-beamer) [*]: Plantilla para generar diapositivas en _Latex_ (_beamer_) 
 - [utfsm-exam](https://github.com/jaimercz/utfsm-exam) [*]: Plantilla para generar certamenes en _Latex_ 
+- [usm-labfis-latex-template](https://github.com/bumch1e/USM-LABFIS-LATEX-TEMPLATE): [*] _Template_ hecha en _LaTeX_ para
+  los laboratorios de los ramos comunes del Departamento de Física.
 
 ## Horarios
 
@@ -86,13 +88,6 @@ Los siguientes recursos son variados y pueden no ser fuentes oficiales del curso
 > Los cursos son `<SIGLA-NUEVA> (<SIGLA-ANTIGUA>)`. En caso de que sean la misma indicar una vez.
 > 
 > Aquellos que tengan `xxx` en la sigla nueva es porque aún no hay confirmación de la sigla en la nueva malla.
-
-
-### FIS-1XX - Física (ramos comunes)
-
-- [Template LaTeX para laboratorios](https://github.com/bumch1e/USM-LABFIS-LATEX-TEMPLATE): [*] _Template_ hecha en _LaTeX_ para
-  los laboratorios de los ramos comunes del Departamento de Física.
-
 
 ### INF20426 (INF280) - Estadistica Computacional
 
