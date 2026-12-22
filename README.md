@@ -87,6 +87,13 @@ Los siguientes recursos son variados y pueden no ser fuentes oficiales del curso
 > 
 > Aquellos que tengan `xxx` en la sigla nueva es porque aún no hay confirmación de la sigla en la nueva malla.
 
+
+### FIS-1XX - Física (ramos comunes)
+
+- [Template LaTeX para laboratorios](https://github.com/bumch1e/USM-LABFIS-LATEX-TEMPLATE): [*] _Template_ hecha en _LaTeX_ para
+  los laboratorios de los ramos comunes del Departamento de Física.
+
+
 ### INF20426 (INF280) - Estadistica Computacional
 
 #### Contenidos
